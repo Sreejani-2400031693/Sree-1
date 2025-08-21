@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            text-align: Center;
+        }
+        .ln{
+         writing-mode: vertical-rl;
+         text-orientation: upright;
+        }
+        .s1{
+         color: Blue;
+         font-size: small;
+        }
+        .s2{
+         color: Red;
+      }
+      .s3{
+         color:cyan;
+         
+      }
+      th{
+         background-color: Orange;
+      }
+      
+    </style>
+</head>
+<body>
+    <table border="1">
+         <caption> S-104 Class Timetable</caption>
+         <tr>
+            <th></th>
+            <th>09:20-10:10</th>
+            <th>10:10-11:00</th>
+            <th>11:10-12:00</th>
+            <th>12:00-12:50</th>
+            <th>12:50-01:50</th>
+            <th>01:50-02:40</th>
+            <th>02:40-03:30</th>
+            <th>03:30-04:20</th>
+         </tr>
+         
+         <tr>
+            <td>Monday</td>
+            <td>----</td>
+            <td class="s1">Sub-1</td>
+            <td class="s1">Sub-2</td>
+            <td>Sub-3</td>
+            <td bgcolor="yellow" rowspan="6" class="ln" font-style="" >Lunch</td>
+            <td>Sub-4</td>
+            <td class="s2">Sub-5</td>
+            <td>Counselling</td>
+        
+         </tr>
+
+         <tr>
+            <td>Tuesday</td>
+            <td class="s2">Sub-1</td>
+            <td>Sub-2</td>
+            <td class="s1">Sub-3</td>
+            <td>Sub-4</td>
+            <td>Library</td>
+            <td class="s2">Sub-5</td>
+            <td>Counselling</td>
+        
+         </tr>
+
+         <tr>
+            <td>Wednesday</td>
+            <td>----</td>
+            <td>Sub-1</td>
+            <td class="s1">Sub-2</td>
+            <td>Sub-3</td>
+            
+            <td colspan="3">Lab</td>
+        
+         </tr>
+
+         <tr>
+            <td>Thursday</td>
+            <td>Sub-1</td>
+            <td class="s2">Sub-2</td>
+            <td>Sub-3</td>
+            <td>Sil</td>
+            
+            <td class="s2">Sub-4</td>
+            <td>Sub-5</td>
+            <td>Counselling</td>
+        
+         </tr>
+
+         <tr>
+            <td>Friday</td>
+            <td>Sub-1</td>
+            <td class="s3">Sub-2</td>
+            <td>Sub-3</td>
+            <td>Sports</td>
+           
+            <td>Sub-4</td>
+            <td class="s3">Sub-5</td>
+            <td>Counselling</td>
+        
+         </tr>
+
+         <tr>
+            <td>Saturday</td>
+            <td>Sub-1</td>
+            <td colspan="3">Seminar</td>
+            
+            <td>Sub-4</td>
+            <td class="s1">Sub-5</td>
+            <td>Counselling</td>
+        
+         </tr>
+
+    </table>
+    
+    
+</body>
+</html>

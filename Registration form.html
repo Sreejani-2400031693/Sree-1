@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student registration</title>
+</head>
+<body>
+    <h2>Student registration Form</h2>
+    <form action="https://newerp.kluniversity.in/">
+<h2>Personal Information</h2>
+    <label for="fn">FullName</label>
+    <input type="text" for="fn" required><br>
+    Gender: <input type="radio" name="Gnder" value="f">Female
+    <input type="radio" name="Gnder" value="m">Male<br>
+    Email: <input type="email" required><br>
+    Contact: <input type="tel" pattern="[0-9]{10}" required><br>
+    Date of Birth: <input type="date" required><br>
+    Adress: <textarea rows="4" required>
+    </textarea>
+<h3>Acadamics Details</h3>
+Branch: <select>
+    <option value="">---select---</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="EEE">EEE</option>
+    <option value="ME">ME</option>
+</select><br>
+Languages Known: <input type="checkbox" name="cb" value="Tel">Telugu
+<input type="checkbox" name="cb" value="Eng">English
+<input type="checkbox" name="cb" value="Hin">Hindi
+<input type="checkbox" name="cb" value="Kannada">Kannada <br>
+Upload Resume: <input type="file"><br>
+<button>Submit</button>
+    </form>
+</body>
+</html>
